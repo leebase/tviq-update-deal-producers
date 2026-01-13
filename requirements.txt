@@ -1,0 +1,7 @@
+# Core dependencies for TVIQ Automated Publisher Update
+# Add your dependencies here as the project develops
+
+# Example dependencies (uncomment/modify as needed):
+# requests>=2.31.0
+# pyyaml>=6.0
+# python-dotenv>=1.0.0

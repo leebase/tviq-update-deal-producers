@@ -1,0 +1,13 @@
+# Example configuration for TVIQ Automated Publisher Update
+# Copy this file to config.yaml and update with your settings
+
+publisher:
+  # Publisher update settings
+  update_interval: 3600  # seconds
+  batch_size: 100
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Add your configuration settings here
